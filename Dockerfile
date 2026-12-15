@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     gnupg \
     ca-certificates \
     wget \
-    && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+    && curl -fsSL https://deb.nodesource.com/setup_24.x | bash - \
     && apt-get install -y --no-install-recommends \
     nodejs \
     chromium \
@@ -49,7 +49,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN npm install -g puppeteer
 
 # Instalar N8N globalmente
-RUN npm install -g n8n
+RUN npm install -g n8n@2.50.11
 
 # Crear usuario para N8N
 RUN useradd -m -u 1000 n8n
